@@ -21,7 +21,7 @@
 
 Summary:    SPIRE components
 Name:       spire-common
-Version:    1.16.1
+Version:    1.17.0
 Release:    1
 Group:      Applications/Internet
 License:    Apache-2.0
