@@ -21,7 +21,7 @@
 
 Summary:    SPIFFE Step SSH
 Name:       spiffe-step-ssh
-Version:    0.3.0
+Version:    0.4.0
 Release:    1
 Group:      Applications/Internet
 License:    Apache-2.0
@@ -64,6 +64,7 @@ rm -rf %{buildroot}
 /usr/lib/systemd/system/sshd.service.d/10-spiffe-step-ssh.conf
 /usr/lib/systemd/system/spiffe-step-ssh@.service
 /usr/lib/systemd/system/spiffe-step-ssh-cleanup.service
+/usr/sbin/spiffe-step-ssh-check-keys
 %config(noreplace) /etc/spiffe/step-ssh
 
 %files -n spiffe-step-ssh-server

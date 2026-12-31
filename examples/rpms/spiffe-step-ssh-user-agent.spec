@@ -21,7 +21,7 @@
 
 Summary:    SPIFFE step-ca ssh user agent
 Name:       spiffe-step-ssh-user-agent
-Version:    0.3.0
+Version:    0.4.0
 Release:    1
 Group:      Applications/Internet
 License:    Apache-2.0
